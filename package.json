@@ -1,0 +1,22 @@
+{
+  "name": "coherent-trace-sampler",
+  "version": "0.1.0",
+  "description": "Sampling decisions that keep every retained trace whole and keep aggregates unbiased: one draw per trace, Horvitz-Thompson weights, and a tail buffer that never emits a truncated trace.",
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "default": "./dist/index.js"
+    }
+  },
+  "files": ["dist", "README.md", "LICENSE"],
+  "scripts": { "build": "tsc", "prepack": "npm run build", "test": "vitest run" },
+  "keywords": ["tracing", "sampling", "observability", "opentelemetry", "spans", "statistics"],
+  "author": "Nick Raddon",
+  "license": "MIT",
+  "repository": { "type": "git", "url": "git+https://github.com/nradawg/coherent-trace-sampler.git" },
+  "engines": { "node": ">=18" },
+  "devDependencies": { "@types/node": "^26.1.2", "typescript": "^5.5.0", "vitest": "^2.0.0" }
+}
